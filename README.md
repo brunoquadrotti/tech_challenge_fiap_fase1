@@ -1,12 +1,17 @@
 # Diagnóstico de Diabetes com Machine Learning
+
 **Tech Challenge – Fase 1 (IADT – FIAP)**  
+
 Autor: **Bruno Quadrotti de Freitas**
 
 ---
 
 ## Objetivo
+
 Desenvolver um modelo de Machine Learning capaz de prever o risco de diabetes tipo 2, utilizando o dataset público do Kaggle:  
+
 [Diabetes Database](https://www.kaggle.com/datasets/mathchi/diabetes-data-set/data)
+
 ---
 
 ## Etapas do Projeto
